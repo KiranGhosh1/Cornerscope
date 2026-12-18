@@ -1,0 +1,23 @@
+# SkillCorner data (not redistributed) and everything derived from it
+opendata/
+cache_corners/
+cache_corners_15s/
+outputs_corners/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Video materials (kept local)
+video_script.md
+*.pptx
